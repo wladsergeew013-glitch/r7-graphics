@@ -1,0 +1,19 @@
+{
+  "name": "r7-graphics",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node tools/build.js",
+    "test": "node tests/browser.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "playwright-core": "1.62.1"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "wladsergeew013-glitch",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wladsergeew013-glitch/r7-graphics.git"
+  }
+}

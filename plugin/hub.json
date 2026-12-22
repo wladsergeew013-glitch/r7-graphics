@@ -1,0 +1,6 @@
+{
+  "api": 1,
+  "id": "r7-graphics",
+  "access": "isolated",
+  "description": "Canvas 2D и WebGL до 4K"
+}
